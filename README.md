@@ -1,0 +1,48 @@
+# Concrete Jungle 3D
+
+A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, and make it through the cold nights, alone or with friends.
+
+## Download and play (Windows)
+
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 40 MB).
+2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
+3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
+
+Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press **Alt+Enter** to switch between windowed and fullscreen.
+
+## Controls
+
+| Key | Action |
+| --- | --- |
+| W A S D | Move |
+| Shift | Run |
+| Space | Jump |
+| Mouse | Look around |
+| Left click | Swing, place or eat the selected item |
+| Right click or X | Pick up |
+| E | Search trash cans, enter shops and the subway |
+| C | Sit |
+| F | Eat |
+| Tab | Bag and crafting |
+| R | Rotate what you're placing |
+| G | Give to another player |
+| Enter | Chat |
+| 1 to 9 | Pick a hotbar slot |
+| Esc | Menu |
+
+## Playing with friends
+
+- **Same network (LAN):** one player clicks **Host LAN**. The others type the host's local IP address (for example `192.168.1.20`) and click **Join IP**. Allow the game through Windows Firewall when it asks.
+- **Over the internet:** the host has to forward **UDP port 7777** on their router to their PC. Friends then join using the host's public IP address.
+- Online join codes aren't set up yet.
+
+## Where things are stored
+
+- Game files: `%LOCALAPPDATA%\ConcreteJungle3D`
+- Saves (your character and camp): `%USERPROFILE%\AppData\LocalLow\Concrete Jungle\Concrete Jungle 3D`
+
+To uninstall, delete both folders and the exe.
+
+## About
+
+Built with Unity 6. The models and animations were made in Blender.
