@@ -8,7 +8,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
-Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press **Alt+Enter** to switch between windowed and fullscreen.
+Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press **F11** to switch between windowed and fullscreen.
 
 ## Controls
 
@@ -18,21 +18,28 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Shift | Run |
 | Space | Jump |
 | Mouse | Look around |
-| Left click | Swing, place or eat the selected item |
+| Left click | Swing, or use the selected item |
 | Right click or X | Pick up |
-| E | Search trash cans, enter shops and the subway |
+| E | Search trash cans, ask people for change, enter shops and the subway |
+| L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
 | F | Eat |
-| Tab | Bag and crafting |
-| R | Rotate what you're placing |
+| Tab or I | Bag, crafting and camp building |
+| B | Build mode |
+| M | City map |
 | G | Give to another player |
 | Enter | Chat |
 | 1 to 9 | Pick a hotbar slot |
+| F11 | Fullscreen |
 | Esc | Menu |
+
+**In build mode:** mouse wheel or Q / E turns the piece, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
+
+The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
 
 ## Playing with friends
 
-- **Same network (LAN):** one player clicks **Host LAN**. The others type the host's local IP address (for example `192.168.1.20`) and click **Join IP**. Allow the game through Windows Firewall when it asks.
+- **Same network (LAN):** everyone opens **Multiplayer**. One player clicks **Host a game**, which shows their local IP address (for example `192.168.1.20`). The others type that address and click **Join**. Allow the game through Windows Firewall when it asks.
 - **Over the internet:** the host has to forward **UDP port 7777** on their router to their PC. Friends then join using the host's public IP address.
 - Online join codes aren't set up yet.
 
