@@ -4,7 +4,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 45 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 49 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -58,4 +58,4 @@ To uninstall, delete both folders and the exe.
 
 ## About
 
-Built with Unity 6. The models and animations were made in Blender. Music: *Hobo Survival Soundtrack*.
+Built with Unity 6. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*.
