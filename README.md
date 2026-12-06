@@ -35,6 +35,8 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 
 **In build mode:** mouse wheel or Q / E turns the piece, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
 
+Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof halves the night cold.
+
 The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
 
 ## Music
