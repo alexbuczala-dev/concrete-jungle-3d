@@ -4,7 +4,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 49 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 50 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -18,7 +18,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Shift | Run |
 | Space | Jump |
 | Mouse | Look around |
-| Left click | Swing, or use the selected item |
+| Left click | Swing, or use the selected item (cast and reel in with a fishing rod) |
 | Right click or X | Pick up |
 | E | Search trash cans, ask people for change, enter shops and the subway |
 | L | Light a trash can on fire (needs a lighter) |
@@ -39,9 +39,13 @@ Walls snap end to end at whatever angle you turn them, and a corner post closes 
 
 The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
 
+## Fishing
+
+Craft a **fishing rod** from 2 wood, 1 rag and 1 scrap, or buy one at the pawn shop. Hold it, face the pond in Central Park and click to cast. When the float dips, click fast to reel in. The pond is full of fish; the river works too, but bites are slower and you'll pull up more junk. Cook raw fish on a fire (E) before you eat it.
+
 ## Music
 
-The game comes with its own six-track album, *Hobo Survival Soundtrack*. By default the music follows what you're doing: a wandering tune on the streets, a calm one at camp, a fight track, chase music when the cops are after you and a sad one when you're hurt or knocked out. In **Settings** you can switch to playing the whole album on shuffle, skip to the next song or change the volume.
+The game comes with its own six-track album, *Hobo Survival Soundtrack*, played on real instruments: harmonica, guitars, fiddle, banjo, sax, trumpet, piano and strings. By default the music follows what you're doing: a wandering tune on the streets, a calm one at camp, a fight track, chase music when the cops are after you and a sad one when you're hurt or knocked out. In **Settings** you can switch to playing the whole album on shuffle, skip to the next song or change the volume.
 
 ## Playing with friends
 
@@ -58,4 +62,4 @@ To uninstall, delete both folders and the exe.
 
 ## About
 
-Built with Unity 6. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*.
+Built with Unity 6. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth.
