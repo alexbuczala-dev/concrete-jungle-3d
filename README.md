@@ -20,14 +20,15 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out |
-| Left click | Swing, or use the selected item (cast and reel in with a fishing rod) |
+| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot) |
 | Right click or X | Pick up |
-| E | Search trash cans, ask people for change, enter shops, board a subway train |
+| E | Search trash cans, ask people for change, talk to trading hobos, enter shops, board a subway train |
 | L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
 | F | Eat |
 | Tab or I | Bag, crafting and camp building |
 | B | Build mode |
+| T (hold) | Emote wheel: point at an emote and let go |
 | M | City map |
 | G | Give to another player |
 | Enter | Chat |
@@ -35,7 +36,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | F11 | Fullscreen |
 | Esc | Menu |
 
-**In build mode:** mouse wheel or Q / E turns the piece, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
+**In build mode:** Z / X flips between the Camp, Furniture and Decor pages, 1 to 9 picks a piece, mouse wheel or Q / E turns it, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
 
 Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof halves the night cold.
 
@@ -53,6 +54,17 @@ Look for the green globes and the **SUBWAY** sign, and walk down the stairs. It'
 
 A train pulls in about every 48 seconds. While its doors are open, stand by one and press **E** to ride to another station: pay the $2.75 fare, or hop on without paying and hope the cops don't notice. Riding a train resets the loitering clock.
 
+## Hobos who trade
+
+Five hobos around the city trade with you. Walk up and press **E** to talk. The map shows them in green.
+
+- **Tinker Tom** (the rail yard) sells gadget blueprints: the **slingshot**, a camp stove and a razor-wire barricade.
+- **Sir Reginald** (in his armchair under the elevated highway) sells furniture blueprints: crate seat, armchair, cable-spool table, shelf, rug and lantern.
+- **Lawn Gnome Larry** (Central Park, by the gazebo) sells decor blueprints: snake plant, plastic flamingo, garden gnome, Christmas tree, flag and an old TV.
+- **Threads** (the subway platform) sells nine complete outfits, from a Cardboard Knight to a Traffic Cone King. Change your look any time in the bag's **Style** tab.
+- **Jiggy Joe** (Times Square) sells emotes. Hold **T** for the emote wheel, point at one and let go.
+
+A blueprint unlocks its recipe or build piece for good. The slingshot fires nuts & bolts: craft 8 from one scrap, or find them in scrap heaps and boxcars. Sit in your armchair, on your rug or on a crate to stay warmer at night, and use the stove as a small fire.
 ## Fishing
 
 Craft a **fishing rod** from 2 wood, 1 rag and 1 scrap, or buy one at the pawn shop. Hold it, face the pond in Central Park and click to cast. When the float dips, click fast to reel in. The pond is full of fish; the river works too, but bites are slower and you'll pull up more junk. Cook raw fish on a fire (E) before you eat it.
