@@ -18,9 +18,11 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Shift | Run |
 | Space | Jump |
 | Mouse | Look around |
+| Mouse wheel | Pick the next or previous hotbar slot |
+| Ctrl + wheel, or + / - | Zoom the camera in and out |
 | Left click | Swing, or use the selected item (cast and reel in with a fishing rod) |
 | Right click or X | Pick up |
-| E | Search trash cans, ask people for change, enter shops and the subway |
+| E | Search trash cans, ask people for change, enter shops, board a subway train |
 | L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
 | F | Eat |
@@ -38,6 +40,18 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof halves the night cold.
 
 The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
+
+## The city
+
+The grid of streets and avenues is cut by **Broadway**, a brick-paved boulevard running corner to corner through a string of squares: Lincoln Square, Columbus Circle, Times Square, Herald Square, Madison Square, Union Square and Astor Place. Every corner has street signs and every shop has its own sign, so you can find your way by name.
+
+Off the streets there's more to explore: **Central Park** with its pond, paths, a gazebo and a bandshell; the **rail yard** with boxcars you can shelter in; **the projects**; piers with sheds along both rivers; and an **elevated highway** along the East River that keeps the snow off anyone camped underneath. The map (M) labels them all.
+
+## The subway
+
+Look for the green globes and the **SUBWAY** sign, and walk down the stairs. It's warm down there, even on the coldest night. But the transit cops don't like loiterers: after a minute and a half they warn you, and after two and a half minutes they ticket you ($10, then $20, then $40). If you can't pay, they walk you back up to the street. The corner of the screen shows how long you've been down there and when the next train is due.
+
+A train pulls in about every 48 seconds. While its doors are open, stand by one and press **E** to ride to another station: pay the $2.75 fare, or hop on without paying and hope the cops don't notice. Riding a train resets the loitering clock.
 
 ## Fishing
 
@@ -62,4 +76,4 @@ To uninstall, delete both folders and the exe.
 
 ## About
 
-Built with Unity 6. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth.
+Built with Unity 6 and the Universal Render Pipeline, with soft shadows, ambient occlusion, real-time reflections and colour grading that changes from golden hour to night to the fluorescent subway. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth.
