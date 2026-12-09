@@ -1,6 +1,6 @@
 # Concrete Jungle 3D
 
-A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, and make it through a year of seasons, from freezing winter nights to scorching summer days, alone or with friends.
+A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, tame stray dogs to pull your shopping cart, busk for change, and make it through a year of seasons, from freezing winter nights to scorching summer days, alone or with friends.
 
 ## Download and play (Windows)
 
@@ -20,11 +20,14 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out |
-| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player) |
+| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking) |
 | Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
 | Right click or X | Pick up |
-| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train |
+| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal |
 | Q | Grab a shopping cart and push it, or let go of it |
+| H | Hitch your leashed dogs to the cart you're pushing, or unhitch them |
+| V (hold) | Orders for your animals: point at one and let go |
+| D F J K or arrow keys | Hit the notes while busking |
 | L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
 | F | Eat |
@@ -64,6 +67,24 @@ Searching trash now opens a **loot window**: take what you want, one at a time o
 
 **Shopping carts** sit outside the bodegas and around the city. Press **E** to look inside and move things between the cart and your bag (it holds 90 kg), and **Q** to grab the handle and push it along. A cart belongs to whoever pushed it last, so other players can wheel yours away if you leave it lying around.
 
+## Stray animals, needles and taming
+
+**Stray cats** keep to the alleys and sidewalks and keep their distance. **Stray dogs** roam the parks, the projects, the rail yard and empty lots: they leave you alone by day, but guard their patch at night.
+
+A **heroin needle** knocks someone out for a full minute. Craft one from a syringe and a baggie, find one (very rarely) in the trash, or buy one from **Slim** in the projects. Hold it, walk right up to a hobo or an animal and click. A hobo can't move a muscle for a minute, and water won't bring them round. Cops are off limits, pigeons are too quick, and doing it in front of a cop is assault.
+
+While an animal is out cold, press **E** to feed it and it's yours. Any food works, but dogs love meat, cats love fish, and rats and raccoons love scraps and pizza. You can keep up to four. Your animals follow you, heal over time (faster if you feed them) and come back with you next time you play. If anyone attacks you, they go after them. A badly hurt pet runs off for good, and another hobo can steal yours with a needle and a snack.
+
+Hold **V** for the command wheel: **Follow**, **Stay**, **Attack** whatever you're looking at, or **Call off**.
+
+## Leashes and dog sleds
+
+Craft a **rope leash** from 3 rags and 1 scrap (or buy one at the pawn shop), hold it and click your dog to clip it on; you need one leash per dog. Then grab a shopping cart (**Q**) and press **H** to hitch your leashed dogs to it, up to four. **W** mushes, **A/D** steer, **S** brakes and **H** unhitches. One dog pulls you about three times as fast as you can push, and every extra dog adds speed. Crash at speed and it hurts. If another hobo grabs your cart, your dogs jump out of the harness.
+
+## Busking
+
+Get a **harmonica** (benches, boxcars, the pawn shop) or a **guitar** (craft from 3 wood, 1 scrap and 1 rag, find in dumpsters, or buy at the pawn shop), hold it and click to play. Notes fall down four lanes; hit **D F J K** or the arrow keys as each one crosses the line. People walking by stop to listen and drop money in your hat: the better you play, the more of them give and the more they give, from small change for rough playing up to a few dollars, and the odd five on a long perfect streak. Fewer people stop at night, and people you've pestered for change won't give you anything. **Esc** stops playing.
+
 ## Asking for change
 
 People get annoyed if you keep asking. Ask the same person twice and they snap at you; a third time and they call the cops. Pester too many people in a short time and the whole street turns on you. If the cops catch you for harassment, you're fined.
@@ -82,13 +103,14 @@ A train pulls in about every 48 seconds. While its doors are open, stand by one 
 
 ## Hobos who trade
 
-Five hobos around the city trade with you. Walk up and press **E** to talk. The map shows them in green.
+Six hobos around the city trade with you. Walk up and press **E** to talk. The map shows them in green.
 
 - **Tinker Tom** (the rail yard) sells gadget blueprints: the **slingshot**, a camp stove and a razor-wire barricade.
 - **Sir Reginald** (in his armchair under the elevated highway) sells furniture blueprints: crate seat, armchair, cable-spool table, shelf, rug and lantern.
 - **Lawn Gnome Larry** (Central Park, by the gazebo) sells decor blueprints: snake plant, plastic flamingo, garden gnome, Christmas tree, flag and an old TV.
 - **Threads** (the subway platform) sells nine complete outfits, from a Cardboard Knight to a Traffic Cone King. Change your look any time in the bag's **Style** tab.
 - **Jiggy Joe** (Times Square) sells emotes. Hold **T** for the emote wheel, point at one and let go.
+- **Slim** (the projects) sells heroin needles, syringes and baggies.
 
 A blueprint unlocks its recipe or build piece for good. The slingshot fires nuts & bolts: craft 8 from one scrap, or find them in scrap heaps and boxcars. Sit in your armchair, on your rug or on a crate to stay warmer at night, and use the stove as a small fire.
 ## Fishing
