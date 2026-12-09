@@ -1,6 +1,6 @@
 # Concrete Jungle 3D
 
-A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, tame stray dogs to pull your shopping cart, busk for change, and make it through a year of seasons, from freezing winter nights to scorching summer days, alone or with friends.
+A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, tame stray dogs to pull your shopping cart, busk for change, and make it through a year of seasons in a city that sprawls from Harlem to the crooked old lanes of the Financial District, alone or with friends.
 
 ## Download and play (Windows)
 
@@ -91,7 +91,14 @@ People get annoyed if you keep asking. Ask the same person twice and they snap a
 
 ## The city
 
-The grid of streets and avenues is cut by **Broadway**, a brick-paved boulevard running corner to corner through a string of squares: Lincoln Square, Columbus Circle, Times Square, Herald Square, Madison Square, Union Square and Astor Place. Every corner has street signs and every shop has its own sign, so you can find your way by name.
+The island is about a kilometre across, from 12th Av out to Avenue C, and runs from 125th St down to Water St at the southern tip. Midtown is still laid out in avenues and streets, cut corner to corner by **Broadway**, a brick-paved boulevard running through a string of squares: Lincoln Square, Columbus Circle, Times Square, Herald Square, Madison Square, Union Square and Foley Square. But the grid doesn't run everywhere:
+
+- **Below Canal St** the grid stops. The **Financial District** is a tangle of old lanes like Pearl St, Stone St and Maiden Ln. They meet at odd angles and dead ends, between blocks of every size, with glass towers standing over little brick buildings. Some lanes are cobbled and only for walking.
+- **Greenwich Village** and the **Lower East Side** have their own crooked streets too.
+- Streets often stop at a big block or jog sideways instead of running straight through.
+- Some blocks have been turned into other things: squares with fountains (Washington Square, Gramercy Park, Bowling Green); office towers on their own plazas; housing estates like Stuyvesant Town; warehouse districts and the Fish Market; and scrapyards full of wrecked cars.
+
+Every corner has street signs and every shop has its own sign, so you can find your way by name. The top of the screen tells you where you are, down to the lane you're standing on.
 
 Off the streets there's more to explore: **Central Park** with its pond, paths, a gazebo and a bandshell; the **rail yard** with boxcars you can shelter in; **the projects**; piers with sheds along both rivers; and an **elevated highway** along the East River that keeps the snow off anyone camped underneath. The map (M) labels them all.
 
