@@ -1,10 +1,10 @@
 # Concrete Jungle 3D
 
-A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, and make it through the cold nights, alone or with friends.
+A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, and make it through a year of seasons, from freezing winter nights to scorching summer days, alone or with friends.
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 50 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 60 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -20,9 +20,11 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out |
-| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot) |
+| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player) |
+| Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
 | Right click or X | Pick up |
-| E | Search trash cans, ask people for change, talk to trading hobos, enter shops, board a subway train |
+| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train |
+| Q | Grab a shopping cart and push it, or let go of it |
 | L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
 | F | Eat |
@@ -38,9 +40,33 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 
 **In build mode:** Z / X flips between the Camp, Furniture and Decor pages, 1 to 9 picks a piece, mouse wheel or Q / E turns it, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
 
-Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof halves the night cold.
+Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof keeps the wind and rain off.
 
 The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
+
+## Seasons and body temperature
+
+Every 30 in-game days the season turns: **winter**, **spring**, **summer**, **fall**, and round again. The snow melts, the trees blossom, then go green, then orange; spring and fall bring rain, and summer days are scorching. The calendar is saved with the world.
+
+The **Temp** gauge shows your body temperature. Blue on the left is freezing: you slow down more and more, then start taking damage. Red on the right is heatstroke: you take damage, and if it maxes out you pass out for a few seconds. Fires, your bed, your chair, a roof, the subway and the Mission all help in the cold. In the heat, find shade, drink water, take layers off, or pour a bottle of water over your head (Shift + click). Another player can throw water over you to cool you down, and it brings you round if you've passed out.
+
+## Clothes
+
+You wear a **top**, **bottoms**, **shoes** and a **hat**, and you can change each one in the bag's **Style** tab. Every piece has a warmth rating: a puffer jacket and a trapper hat keep you alive in January, but cook you in July. Buy clothes from Threads, take one piece a day from the Mission's donation bin, or find them in dumpsters.
+
+You can also take everything off and go **streaking** in your boxers. You'll freeze in winter, but it's the coolest way through a summer day. If a cop sees you, you're arrested and spend a day in a jail cell, unless you pay $50 bail at the cell door.
+
+## Carrying and shopping carts
+
+Everything you carry has a weight, and you can carry 30 kg. Over that you slow right down, can't run, and past 125% you can't jump. Your bag (Tab) shows the total.
+
+Searching trash now opens a **loot window**: take what you want, one at a time or all at once (E), and whatever you leave goes back in for the next hobo.
+
+**Shopping carts** sit outside the bodegas and around the city. Press **E** to look inside and move things between the cart and your bag (it holds 90 kg), and **Q** to grab the handle and push it along. A cart belongs to whoever pushed it last, so other players can wheel yours away if you leave it lying around.
+
+## Asking for change
+
+People get annoyed if you keep asking. Ask the same person twice and they snap at you; a third time and they call the cops. Pester too many people in a short time and the whole street turns on you. If the cops catch you for harassment, you're fined.
 
 ## The city
 
@@ -78,6 +104,10 @@ The game comes with its own six-track album, *Hobo Survival Soundtrack*, played 
 - **Same network (LAN):** everyone opens **Multiplayer**. One player clicks **Host a game**, which shows their local IP address (for example `192.168.1.20`). The others type that address and click **Join**. Allow the game through Windows Firewall when it asks.
 - **Over the internet:** the host has to forward **UDP port 7777** on their router to their PC. Friends then join using the host's public IP address.
 - Online join codes aren't set up yet.
+
+## Traffic
+
+Cars are faster now, and getting hit by one takes most of your health. Cross at the lights.
 
 ## Where things are stored
 
