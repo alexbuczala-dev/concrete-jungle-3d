@@ -1,4 +1,4 @@
-# Concrete Jungle 3D
+﻿# Concrete Jungle 3D
 
 A multiplayer survival game about living rough in New York City. Dig through trash for cans and food, sell them at the can redemption, build a camp out of cardboard and barrel fires, tame stray dogs to pull your shopping cart, busk for change, and make it through a year of seasons in a city that sprawls from Harlem to the crooked old lanes of the Financial District, alone or with friends.
 
@@ -73,7 +73,9 @@ Searching trash now opens a **loot window**: take what you want, one at a time o
 
 A **heroin needle** knocks someone out for a full minute. Craft one from a syringe and a baggie, find one (very rarely) in the trash, or buy one from **Slim** in the projects. Hold it, walk right up to a hobo or an animal and click. A hobo can't move a muscle for a minute, and water won't bring them round. Cops are off limits, pigeons are too quick, and doing it in front of a cop is assault.
 
-While an animal is out cold, press **E** to feed it and it's yours. Any food works, but dogs love meat, cats love fish, and rats and raccoons love scraps and pizza. You can keep up to four. Your animals follow you, heal over time (faster if you feed them) and come back with you next time you play. If anyone attacks you, they go after them. A badly hurt pet runs off for good, and another hobo can steal yours with a needle and a snack.
+While an animal is out cold, press **E** to feed it and it's yours. Any food works, but dogs love meat, cats love fish, and rats and raccoons love scraps and pizza. **Rats** don't even need the needle: hold out some food to a stray rat that isn't attacking you and it's yours. You can keep up to four. Your animals follow you, heal over time (faster if you feed them) and come back with you next time you play. If anyone attacks you, they go after them.
+
+Rats bite hard now, and you don't heal at all for 8 seconds after taking damage, so you can't just stand there and outlast one. Fight back or run. A badly hurt pet runs off for good, and another hobo can steal yours with a needle and a snack.
 
 Hold **V** for the command wheel: **Follow**, **Stay**, **Attack** whatever you're looking at, or **Call off**.
 
@@ -101,6 +103,10 @@ The island is about a kilometre across, from 12th Av out to Avenue C, and runs f
 Every corner has street signs and every shop has its own sign, so you can find your way by name. The top of the screen tells you where you are, down to the lane you're standing on.
 
 Off the streets there's more to explore: **Central Park** with its pond, paths, a gazebo and a bandshell; the **rail yard** with boxcars you can shelter in; **the projects**; piers with sheds along both rivers; and an **elevated highway** along the East River that keeps the snow off anyone camped underneath. The map (M) labels them all.
+
+Both rivers are lined with a **river walk**: pale granite paving, a stone coping along the edge and an iron railing all the way round. The river walls run straight for long stretches and turn in clean diagonal bends.
+
+On the Hudson below the Meatpacking District is **the Shipyard**: a concrete wharf with a freighter tied up alongside, a dock crane on its rails, bollards and stacks of shipping containers. A few containers stand open with a blanket and some cardboard inside. They're dry places to sleep and worth searching.
 
 ## The subway
 
@@ -136,7 +142,7 @@ The game comes with its own six-track album, *Hobo Survival Soundtrack*, played 
 
 ## Traffic
 
-Cars are faster now, and getting hit by one takes most of your health. Cross at the lights.
+Cars and taxis drive the whole road network: straight on, left or right at every junction, and they only turn round at a dead end. They stop at red lights behind the crosswalk, queue nose to tail and take turns at junctions without lights. Every player sees the same traffic. You can see cars a long way down the avenues now. Getting hit by one takes most of your health, so cross at the lights.
 
 ## Where things are stored
 
