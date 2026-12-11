@@ -14,6 +14,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 
 - **Controls** (on the main menu, or Menu then Controls): change any key, mouse button or controller button. Click an action, then press the new key. Each action has two keyboard slots and one controller button; right-click a key to clear it, and if you pick a key that's already used, the two swap. There are also mouse and stick sensitivity, invert look, swap sticks, stick dead zone and run-toggle settings.
 - **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
+- **Voice chat**: open mic, push to talk or off, which microphone, mic sensitivity with a live level meter, a "hear yourself" test, voice volume, and a mute button for each player.
 - **Sound**: music volume, music that follows what you're doing or the whole album on shuffle, and skip to the next song.
 
 ## Controls
@@ -46,6 +47,7 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | M | City map |
 | G | Give to another player |
 | Enter | Chat |
+| P (hold) | Push to talk (when Voice chat is set to push to talk) |
 | 1 to 9 | Pick a hotbar slot |
 | F11 | Fullscreen |
 | Esc | Menu |
@@ -175,6 +177,14 @@ Craft a **fishing rod** from 2 wood, 1 rag and 1 scrap, or buy one at the pawn s
 ## Music
 
 The game comes with its own six-track album, *Hobo Survival Soundtrack*, played on real instruments: harmonica, guitars, fiddle, banjo, sax, trumpet, piano and strings. By default the music follows what you're doing: a wandering tune on the streets, a calm one at camp, a fight track, chase music when the cops are after you and a sad one when you're hurt or knocked out. In **Sound** you can switch to playing the whole album on shuffle, skip to the next song or change the volume.
+
+## Voice chat
+
+In a multiplayer game you can talk out loud to anyone near you. Voices come from where people are standing and get quieter as they walk away; past about 40 m nobody hears you. A green speaker shows next to someone's name tag while they talk, and the strip above your health bars lists who's talking.
+
+Voice chat starts on **open mic**: your mic turns on when you speak. Open **Voice chat** from the menu to switch to **push to talk** (hold **P**) or turn it **off**. The same screen has your microphone, a level meter and sensitivity slider, a **Hear yourself** test, voice volume and a **Mute** button for each player. Your mic is only used while someone else is in the game with you or the Voice chat screen is open, and never when voice chat is off. Wear headphones, or other people will hear themselves echo back through your mic.
+
+If nobody can hear you, open Windows Settings, then **Privacy & security**, then **Microphone**, and turn on **Let desktop apps access your microphone**.
 
 ## Playing with friends
 
