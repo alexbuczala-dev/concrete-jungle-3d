@@ -10,7 +10,15 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press **F11** to switch between windowed and fullscreen.
 
+## Settings
+
+- **Controls** (on the main menu, or Menu then Controls): change any key, mouse button or controller button. Click an action, then press the new key. Each action has two keyboard slots and one controller button; right-click a key to clear it, and if you pick a key that's already used, the two swap. There are also mouse and stick sensitivity, invert look, swap sticks, stick dead zone and run-toggle settings.
+- **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
+- **Sound**: music volume, music that follows what you're doing or the whole album on shuffle, and skip to the next song.
+
 ## Controls
+
+These are the default keys. Change any of them in **Controls**; the prompts on screen always show the keys you've set.
 
 | Key | Action |
 | --- | --- |
@@ -42,11 +50,38 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 | F11 | Fullscreen |
 | Esc | Menu |
 
+### Controller
+
+Xbox and PlayStation controllers both work; plug one in and pick it up. The game names the buttons the way your controller does.
+
+| Xbox (PlayStation) | Action |
+| --- | --- |
+| Left stick | Move (click it to run until you stop) |
+| Right stick | Look around |
+| A (Cross) | Jump |
+| B (Circle) | Pick up; back out of a menu |
+| X (Square) | Search, talk, enter, look inside, feed |
+| Y (Triangle) | Eat |
+| RT (R2) | Swing, or use the selected item |
+| LT (L2), hold | Emote wheel: point with the right stick and let go |
+| LB / RB (L1 / R1) | Previous / next hotbar item |
+| Click the right stick | Sit; hitch or unhitch your dogs while pushing a cart |
+| D-pad up | Map |
+| D-pad down | Build mode |
+| D-pad left, hold | Orders for your animals |
+| D-pad right | Grab or let go of a shopping cart |
+| View (Share) | Bag, crafting and camp building |
+| Menu (Options) | Menu |
+
+In menus the left stick moves a pointer, A clicks, the right stick scrolls and B goes back. In build mode RT places, LB / RB turn the piece, the D-pad picks a piece, LT flips the page, Y / X tilt, clicking the right stick squares it up and B leaves. When busking, the four lanes are LT, LB, RB and RT.
+
 **In build mode:** Z / X flips between the Camp, Furniture and Decor pages, 1 to 9 picks a piece, mouse wheel or Q / E turns it, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
 
 Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof keeps the wind and rain off.
 
-The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and other players, with the distance to each.
+The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and the players in your group, with the distance to each.
+
+The map (**M**) zooms in with the mouse wheel or **+** / **-**; drag it to look around and click **Find me** to jump back to where you are.
 
 ## Seasons and body temperature
 
@@ -139,13 +174,14 @@ Craft a **fishing rod** from 2 wood, 1 rag and 1 scrap, or buy one at the pawn s
 
 ## Music
 
-The game comes with its own six-track album, *Hobo Survival Soundtrack*, played on real instruments: harmonica, guitars, fiddle, banjo, sax, trumpet, piano and strings. By default the music follows what you're doing: a wandering tune on the streets, a calm one at camp, a fight track, chase music when the cops are after you and a sad one when you're hurt or knocked out. In **Settings** you can switch to playing the whole album on shuffle, skip to the next song or change the volume.
+The game comes with its own six-track album, *Hobo Survival Soundtrack*, played on real instruments: harmonica, guitars, fiddle, banjo, sax, trumpet, piano and strings. By default the music follows what you're doing: a wandering tune on the streets, a calm one at camp, a fight track, chase music when the cops are after you and a sad one when you're hurt or knocked out. In **Sound** you can switch to playing the whole album on shuffle, skip to the next song or change the volume.
 
 ## Playing with friends
 
 - **Same network (LAN):** everyone opens **Multiplayer**. One player clicks **Host a game**, which shows their local IP address (for example `192.168.1.20`). The others type that address and click **Join**. Allow the game through Windows Firewall when it asks.
 - **Over the internet:** the host has to forward **UDP port 7777** on their router to their PC. Friends then join using the host's public IP address.
 - Online join codes aren't set up yet.
+- **Groups:** other players don't show on your map or compass unless you team up. Open the menu, then **Group**, and click **Invite** next to someone. They press **Y** to join (or **N** to say no). Group members show on each other's map and compass and their name tags turn blue. Leave from the same page any time.
 
 ## Traffic
 
