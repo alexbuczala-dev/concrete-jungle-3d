@@ -4,7 +4,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 64 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 71 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -151,8 +151,19 @@ Craft a **rope leash** from 3 rags and 1 scrap (or buy one at the pawn shop), ho
 
 ## Busking
 
-Get a **harmonica** (benches, boxcars, the pawn shop) or a **guitar** (craft from 3 wood, 1 scrap and 1 rag, find in dumpsters, or buy at the pawn shop), hold it and click to play. Notes fall down four lanes; hit **D F J K** or the arrow keys as each one crosses the line. People walking by stop to listen and drop money in your hat: the better you play, the more of them give and the more they give, from small change for rough playing up to a few dollars, and the odd five on a long perfect streak. Fewer people stop at night, and people you've pestered for change won't give you anything. **Esc** stops playing.
+Get a **harmonica** (benches, boxcars, the pawn shop) or a **guitar** (craft from 3 wood, 1 scrap and 1 rag, find in dumpsters, or buy at the pawn shop), hold it and click. A songbook opens with five songs for each, from easy to hard:
 
+| Guitar | Harmonica |
+| --- | --- |
+| First Coin | Spare Change Shuffle |
+| Sidewalk Lullaby | Pigeon Waltz |
+| Empty Hat | Lonesome Platform |
+| Rush Hour | Night Shift Blues |
+| Calle Caliente | Steam Whistle Breakdown |
+
+Click one or press its number. The notes you hear fall down four lanes; hit **D F J K** or the arrow keys as each one crosses the line, and hold the ones with a tail. Miss one and your instrument drops out until you hit the next. Choose **the main beats** or **every note** in the songbook; it keeps your best score for both. If the sound is late on your headphones, nudge **Timing** there until it lines up.
+
+People walking by stop to listen and drop money in your hat: the better you play, the more of them give and the more they give, from small change for rough playing up to a few dollars, and the odd five on a long perfect streak. Harder songs pay more, and people tip again when you finish one well. Fewer people stop at night, and people you've pestered for change won't give you anything. **Esc** goes back to the songbook, and again puts the instrument away.
 ## Asking for change
 
 People get annoyed if you keep asking. Ask the same person twice and they snap at you; a third time and they call the cops. Pester too many people in a short time and the whole street turns on you. If the cops catch you for harassment, you're fined.
@@ -228,4 +239,4 @@ To uninstall, delete both folders and the exe.
 
 ## About
 
-Built with Unity 6 and the Universal Render Pipeline, with soft shadows, ambient occlusion, real-time reflections and colour grading that changes from golden hour to night to the fluorescent subway. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth.
+Built with Unity 6 and the Universal Render Pipeline, with soft shadows, ambient occlusion, real-time reflections and colour grading that changes from golden hour to night to the fluorescent subway. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth. The busking songs were composed for this game: guitar from GeneralUser GS, harmonica from Hohner Special 20 recordings in the Versilian Community Sample Library (CC0).
