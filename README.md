@@ -13,7 +13,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 ## Settings
 
 - **Controls** (on the main menu, or Menu then Controls): change any key, mouse button or controller button. Click an action, then press the new key. Each action has two keyboard slots and one controller button; right-click a key to clear it, and if you pick a key that's already used, the two swap. There are also mouse and stick sensitivity, invert look, swap sticks, stick dead zone and run-toggle settings.
-- **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
+- **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, first person or over the shoulder, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
 - **Voice chat**: open mic, push to talk or off, which microphone, mic sensitivity with a live level meter, a "hear yourself" test, voice volume, and a mute button for each player.
 - **Sound**: music volume, music that follows what you're doing or the whole album on shuffle, and skip to the next song.
 
@@ -28,7 +28,8 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | Space | Jump |
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
-| Ctrl + wheel, or + / - | Zoom the camera in and out |
+| Ctrl + wheel, or + / - | Zoom the camera in and out (all the way in is first person) |
+| O or F5 | Switch between first person and over the shoulder |
 | Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking) |
 | Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
 | Right click or X | Pick up |
@@ -77,13 +78,34 @@ Xbox and PlayStation controllers both work; plug one in and pick it up. The game
 
 In menus the left stick moves a pointer, A clicks, the right stick scrolls and B goes back. In build mode RT places, LB / RB turn the piece, the D-pad picks a piece, LT flips the page, Y / X tilt, clicking the right stick squares it up and B leaves. When busking, the four lanes are LT, LB, RB and RT.
 
-**In build mode:** Z / X flips between the Camp, Furniture and Decor pages, 1 to 9 picks a piece, mouse wheel or Q / E turns it, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode.
-
-Walls snap end to end at whatever angle you turn them, and a corner post closes each joint. Aim at the top of a wall to stack another wall on it, or pick the **Scrap roof** and aim at a wall top to lay a roof across it. Standing under a roof keeps the wind and rain off.
+**In build mode:** Z / X flips between the Walls, Camp, Furniture and Decor pages, 1 to 9 (and 0 for the tenth) picks a piece, mouse wheel or Q / E turns it, Shift + wheel or R / F tilts it, T squares it up, left click places it, right click leaves build mode. Hold Ctrl to place a piece exactly where you point, with no snapping.
 
 The compass at the top of the screen points to your camp, the spot you were last knocked out, your dropped stuff, nearby fires and the players in your group, with the distance to each.
 
 The map (**M**) zooms in with the mouse wheel or **+** / **-**; drag it to look around and click **Find me** to jump back to where you are.
+
+## Building a camp
+
+Every piece on the **Walls** page is yours to build from the start, no blueprint needed:
+
+| Piece | Costs | Good for |
+| --- | --- | --- |
+| Cardboard wall, Sheet metal wall | 3 cardboard, or 4 scrap | Full-height walls |
+| Half wall, Metal half wall | 2 cardboard, or 2 scrap | Fences, balcony rails, low walls |
+| Window wall, Metal window wall | 2 cardboard or 3 scrap, and 1 wood | Walls with an opening you can see and shoot through |
+| Plywood door | 3 wood, 1 scrap | A door that only opens for you |
+| Plank floor | 3 wood | The ground, upstairs floors and balconies |
+| Plank stairs | 4 wood, 1 scrap | Getting upstairs |
+| Scrap roof | 2 scrap, 2 wood | The top |
+
+Pieces snap to where you look:
+
+- **Next to a wall:** walls join end to end at whatever angle you turn them, and a corner post closes each joint.
+- **On top of a wall:** point at the top half of a wall, or the air just above it, to stack another one. It lines itself up, and a beam ties the two together. Two half walls make one full wall.
+- **Floors and roofs:** point at the top of a wall to lay one across, or at the edge of another floor to carry it on. A floor hanging out past a wall makes a balcony, and half walls snap along its edge for the rail. Standing under a floor or a roof keeps the wind and rain off.
+- **Stairs:** they climb the way you're facing, up to the edge of the floor above. Leave the square over them open.
+
+You can have up to 150 pieces in your camp.
 
 ## Seasons and body temperature
 
