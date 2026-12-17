@@ -26,14 +26,15 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | W A S D | Move |
 | Shift | Run |
 | Space | Jump |
+| Ctrl (hold) | Crouch: you creep along slowly, and animals don't notice you until you're close (Ctrl + wheel still zooms the camera) |
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out (all the way in is first person) |
 | O or F5 | Switch between first person and over the shoulder |
-| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking) |
+| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking); throw whoever you're carrying |
 | Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
 | Right click or X | Pick up |
-| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal |
+| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal, scrape up roadkill, lift someone who's out cold over your shoulder (and put them down again) |
 | Q | Grab a shopping cart and push it, or let go of it |
 | H | Hitch your leashed dogs to the cart you're pushing, or unhitch them |
 | V (hold) | Orders for your animals: point at one and let go |
@@ -68,7 +69,7 @@ Xbox and PlayStation controllers both work; plug one in and pick it up. The game
 | RT (R2) | Swing, or use the selected item |
 | LT (L2), hold | Emote wheel: point with the right stick and let go |
 | LB / RB (L1 / R1) | Previous / next hotbar item |
-| Click the right stick | Sit; hitch or unhitch your dogs while pushing a cart |
+| Click the right stick | Crouch (click again to stand); hold it to sit; hitch or unhitch your dogs while pushing a cart |
 | D-pad up | Map |
 | D-pad down | Build mode |
 | D-pad left, hold | Orders for your animals |
@@ -111,7 +112,7 @@ You can have up to 150 pieces in your camp.
 
 Every 30 in-game days the season turns: **winter**, **spring**, **summer**, **fall**, and round again. The snow melts, the trees blossom, then go green, then orange; spring and fall bring rain, and summer days are scorching. The calendar is saved with the world.
 
-The **Temp** gauge shows your body temperature. Blue on the left is freezing: you slow down more and more, then start taking damage. Red on the right is heatstroke: you take damage, and if it maxes out you pass out for a few seconds. Fires, your bed, your chair, a roof, the subway and the Mission all help in the cold. In the heat, find shade, drink water, take layers off, or pour a bottle of water over your head (Shift + click). Another player can throw water over you to cool you down, and it brings you round if you've passed out.
+The **Temp** gauge shows your body temperature. Blue on the left is freezing: you slow down more and more, then start taking damage. Red on the right is heatstroke: you take damage, and if it maxes out you pass out for about 15 seconds. Let it fall right to the bottom of the blue and the cold knocks you out instead. You lie there for up to 25 seconds, still freezing (though slower than if you were awake), and only warming up brings you round. Fires, your bed, your chair, a roof, the subway and the Mission all help in the cold. In the heat, find shade, drink water, take layers off, or pour a bottle of water over your head (Shift + click). Another player can throw water over you to cool you down, and it brings you round if you've passed out from the heat (not from the cold). A friend can also pick you up and carry you to a fire or into the shade: being carried keeps you warmer, and you take longer to come round.
 
 ## Clothes
 
@@ -120,6 +121,14 @@ You wear a **top**, **bottoms**, **shoes** and a **hat**, and you can change eac
 At Threads, pick anything and a big picture shows you wearing it over what you've got on. **Inspect** fills the screen with it: drag to turn it round, right-drag to move it, and use the mouse wheel to zoom in on the details. The Style tab has Inspect buttons too.
 
 You can also take everything off and go **streaking** in your boxers. You'll freeze in winter, but it's the coolest way through a summer day. If a cop sees you, you're arrested and spend a day in a jail cell, unless you pay $50 bail at the cell door.
+
+## Knocked flying, falls and carrying
+
+Your hobo has a real body now. Get hit by a car and you're thrown down the street, tumbling, and land wherever physics takes you. Then you pick yourself up, off your back or off your front depending on how you landed. A long drop (about 4 m or more) hurts and leaves you sprawled on the ground, and so does crashing a dog sled at speed. Anyone lying in the road gets shoved along by the next car.
+
+**Crouch** by holding **Ctrl** (on a controller, click the right stick; hold it to sit instead). You move slowly, you can't run or jump, and you fit under low things. Stray animals don't notice you until you're less than half the usual distance away, so you can sneak up on a cat or past a dog at night.
+
+When somebody is knocked out (from the heat, the cold or a needle), or lying dead before they respawn, walk up and press **E** to **sling them over your shoulder**. They hang there and swing as you walk. You can't run, jump, build or push a cart while you carry someone. Press **E** to lay them down, or **click to throw them** a few metres. If you get hit hard you drop them, and if they come round on your shoulder they wriggle off.
 
 ## Dropping things
 
@@ -139,7 +148,7 @@ Searching trash now opens a **loot window**: take what you want, one at a time o
 
 A **heroin needle** knocks someone out for a full minute. Craft one from a syringe and a baggie, find one (very rarely) in the trash, or buy one from **Slim** in the projects. Hold it, walk right up to a hobo or an animal and click. A hobo can't move a muscle for a minute, and water won't bring them round. Cops are off limits, pigeons are too quick, and doing it in front of a cop is assault.
 
-While an animal is out cold, press **E** to feed it and it's yours. Any food works, but dogs love meat, cats love fish, and rats and raccoons love scraps and pizza. **Rats** don't even need the needle: hold out some food to a stray rat that isn't attacking you and it's yours. You can keep up to four. Your animals follow you, heal over time (faster if you feed them) and come back with you next time you play. If anyone attacks you, they go after them.
+While an animal is out cold, press **E** to feed it and it's yours. Any food works, but dogs love meat, cats love fish, and rats and raccoons love scraps and pizza. **Rats and raccoons** don't even need the needle: hold out some food to one that isn't attacking you. A rat takes anything and it's yours. A raccoon is yours after one helping of something it loves (scraps, pizza, a bagel or fish); anything else, it snatches the first helping and wants a second. You can keep up to four. Your animals follow you, heal over time (faster if you feed them) and come back with you next time you play. If anyone attacks you, they go after them.
 
 Rats bite hard now, and you don't heal at all for 8 seconds after taking damage, so you can't just stand there and outlast one. Fight back or run. A badly hurt pet runs off for good, and another hobo can steal yours with a needle and a snack.
 
@@ -147,7 +156,7 @@ Hold **V** for the command wheel: **Follow**, **Stay**, **Attack** whatever you'
 
 ## Leashes and dog sleds
 
-Craft a **rope leash** from 3 rags and 1 scrap (or buy one at the pawn shop), hold it and click your dog to clip it on; you need one leash per dog. Then grab a shopping cart (**Q**) and press **H** to hitch your leashed dogs to it, up to four. **W** mushes, **A/D** steer, **S** brakes and **H** unhitches. One dog pulls you about three times as fast as you can push, and every extra dog adds speed. Crash at speed and it hurts. If another hobo grabs your cart, your dogs jump out of the harness.
+Craft a **rope leash** from 3 rags and 1 scrap (or buy one at the pawn shop), hold it and click your dog to clip it on; you need one leash per dog. Then grab a shopping cart (**Q**) and press **H** to hitch your leashed dogs to it, up to four. **W** mushes, **A/D** steer, **S** brakes and **H** unhitches. One dog pulls you about three times as fast as you can push, and every extra dog adds speed. Crash at speed and you go flying over the handle. If another hobo grabs your cart, your dogs jump out of the harness.
 
 ## Busking
 
@@ -228,7 +237,7 @@ If nobody can hear you, open Windows Settings, then **Privacy & security**, then
 
 ## Traffic
 
-Cars and taxis drive the whole road network: straight on, left or right at every junction, and they only turn round at a dead end. They stop at red lights behind the crosswalk, queue nose to tail and take turns at junctions without lights. Every player sees the same traffic. You can see cars a long way down the avenues now. Getting hit by one takes most of your health, so cross at the lights.
+Cars and taxis drive the whole road network: straight on, left or right at every junction, and they only turn round at a dead end. They stop at red lights behind the crosswalk, queue nose to tail and take turns at junctions without lights. Every player sees the same traffic. You can see cars a long way down the avenues now. Getting hit by one takes most of your health and throws you down the street, so cross at the lights. Animals get hit too. Most see the car coming and jump clear, but a rat, pigeon or raccoon that doesn't is roadkill: press **E** to scrape it up for meat (or a pelt). A stray cat or dog is badly hurt and lies stunned for a moment. Your own pets pull through, just, and you hear about it.
 
 ## Where things are stored
 
