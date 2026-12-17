@@ -4,7 +4,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 80 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 85 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -31,7 +31,7 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out (all the way in is first person) |
 | O or F5 | Switch between first person and over the shoulder |
-| Left click | Swing, or use the selected item (cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking); throw whoever you're carrying |
+| Left click | Swing, or use the selected item (eat or drink what's in your hand, cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking); throw whoever you're carrying |
 | Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
 | Right click or X | Pick up |
 | E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal, scrape up roadkill, lift someone who's out cold over your shoulder (and put them down again) |
@@ -41,7 +41,7 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | D F J K or arrow keys | Hit the notes while busking |
 | L | Light a trash can on fire (needs a lighter) |
 | C | Sit |
-| F | Eat |
+| F | Eat or drink: the first food on your hotbar, or any in your bag. You lift it to your mouth, even with a weapon in hand |
 | Tab or I | Bag, crafting and camp building |
 | Right click an item in your bag | Drop one (Shift: drop all of it) |
 | B | Build mode |
