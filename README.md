@@ -13,7 +13,7 @@ Needs 64-bit Windows 10 or 11 and a graphics card with DirectX 11 or 12. Press *
 ## Settings
 
 - **Controls** (on the main menu, or Menu then Controls): change any key, mouse button or controller button. Click an action, then press the new key. Each action has two keyboard slots and one controller button; right-click a key to clear it, and if you pick a key that's already used, the two swap. There are also mouse and stick sensitivity, invert look, swap sticks, stick dead zone and run-toggle settings.
-- **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, first person or over the shoulder, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
+- **Graphics**: quality presets (**Low**, **Medium**, **High**, **Ultra**), brightness, field of view, camera bounce (how much the camera bobs with your steps, or off), first person or over the shoulder, windowed, borderless or fullscreen, screen size, VSync and a frame-rate cap. Pick **Low** on an older PC or a laptop.
 - **Voice chat**: open mic, push to talk or off, which microphone, mic sensitivity with a live level meter, a "hear yourself" test, voice volume, and a mute button for each player.
 - **Sound**: music volume, music that follows what you're doing or the whole album on shuffle, and skip to the next song.
 
@@ -146,7 +146,7 @@ Searching trash now opens a **loot window**: take what you want, one at a time o
 
 ## Stray animals, needles and taming
 
-**Stray cats** keep to the alleys and sidewalks and keep their distance. **Stray dogs** roam the parks, the projects, the rail yard and empty lots: they leave you alone by day, but guard their patch at night.
+**Stray cats** keep to the alleys and sidewalks and keep their distance. **Stray dogs** roam the parks, the projects, the rail yard and empty lots: they leave you alone by day, but guard their patch at night. Every stray has its own coat, picked when it turns up: cats come in nine (ginger, grey, brown and silver tabby, black, cream, white, smoke grey and tortoiseshell), and so do dogs (tan, black, chocolate, golden, grey, white, brindle, red, and black and tan). An animal you tame keeps its coat.
 
 A **heroin needle** knocks someone out for a full minute. Craft one from a syringe and a baggie, find one (very rarely) in the trash, or buy one from **Slim** in the projects. Hold it, walk right up to a hobo or an animal and click. A hobo can't move a muscle for a minute, and water won't bring them round. Cops are off limits, pigeons are too quick, and doing it in front of a cop is assault.
 
@@ -194,7 +194,7 @@ Off the streets there's more to explore: **Central Park** with its pond, paths, 
 
 Both rivers are lined with a **river walk**: pale granite paving, a stone coping along the edge and an iron railing all the way round. The river walls run straight for long stretches and turn in clean diagonal bends.
 
-On the Hudson below the Meatpacking District is **the Shipyard**: a concrete wharf with a freighter tied up alongside, a dock crane on its rails, bollards and stacks of shipping containers. A few containers stand open with a blanket and some cardboard inside. They're dry places to sleep and worth searching.
+On the Hudson below the Meatpacking District is **the Shipyard**: a concrete wharf with a freighter tied up alongside, a dock crane on its rails, bollards and stacks of shipping containers. The freighter has her own deck cranes, hatches stacked with containers, a bridge house with lifeboats and a gangway down to the wharf. A few containers stand open with a blanket and some cardboard inside. They're dry places to sleep and worth searching.
 
 ## The subway
 
@@ -239,7 +239,7 @@ If nobody can hear you, open Windows Settings, then **Privacy & security**, then
 
 ## Traffic
 
-Cars and taxis drive the whole road network: straight on, left or right at every junction, and they only turn round at a dead end. They stop at red lights behind the crosswalk, queue nose to tail and take turns at junctions without lights. Every player sees the same traffic. You can see cars a long way down the avenues now. Getting hit by one takes most of your health and throws you down the street, so cross at the lights. Animals get hit too. Most see the car coming and jump clear, but a rat, pigeon or raccoon that doesn't is roadkill: press **E** to scrape it up for meat (or a pelt). A stray cat or dog is badly hurt and lies stunned for a moment. Your own pets pull through, just, and you hear about it.
+Cars, taxis, hatchbacks, pickups, vans and box trucks drive the whole road network: straight on, left or right at every junction, and they only turn round at a dead end. They stop at red lights behind the crosswalk, queue nose to tail and take turns at junctions without lights. Every player sees the same traffic. You can see cars a long way down the avenues now. Getting hit by one takes most of your health and throws you down the street, so cross at the lights. Animals get hit too. Most see the car coming and jump clear, but a rat, pigeon or raccoon that doesn't is roadkill: press **E** to scrape it up for meat (or a pelt). A stray cat or dog is badly hurt and lies stunned for a moment. Your own pets pull through, just, and you hear about it.
 
 ## Where things are stored
 
@@ -250,4 +250,4 @@ To uninstall, delete both folders and the exe.
 
 ## About
 
-Built with Unity 6 and the Universal Render Pipeline, with soft shadows, ambient occlusion, real-time reflections and colour grading that changes from golden hour to night to the fluorescent subway. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. The cloth textures are generated by the game's own tools, and the walk and run are worked out from where each foot lands. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth. The busking songs were composed for this game: guitar from GeneralUser GS, harmonica from Hohner Special 20 recordings in the Versilian Community Sample Library (CC0).
+Built with Unity 6 and the Universal Render Pipeline, with soft shadows, ambient occlusion, real-time reflections and colour grading that changes from golden hour to night to the fluorescent subway. The models and animations were made in Blender: each model is put together from simple shapes, then melted into one smooth, seamless surface. The cloth textures are generated by the game's own tools, and the walk and run are worked out from where each foot lands, so you move at exactly the pace of your steps. Music: *Hobo Survival Soundtrack*, with instrument sounds from GeneralUser GS by S. Christian Collins, rendered with FluidSynth. The busking songs were composed for this game: guitar from GeneralUser GS, harmonica from Hohner Special 20 recordings in the Versilian Community Sample Library (CC0).
