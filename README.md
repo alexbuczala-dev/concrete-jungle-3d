@@ -4,7 +4,7 @@ A multiplayer survival game about living rough in New York City. Dig through tra
 
 ## Download and play (Windows)
 
-1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 85 MB).
+1. Go to the [latest release](../../releases/latest) and download **ConcreteJungle3D.exe** (about 88 MB).
 2. Double-click it. Windows may show *"Windows protected your PC"* because the file isn't code-signed: click **More info**, then **Run anyway**.
 3. The first launch unpacks the game (a few seconds, with a progress bar). Later launches start straight away.
 
@@ -25,22 +25,22 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | --- | --- |
 | W A S D | Move |
 | Shift | Run |
-| Space | Jump |
+| Space | Jump; with a shopping cart rolling, hop on the back and ride it (again to hop off) |
 | Ctrl (hold) | Crouch: you creep along slowly, and animals don't notice you until you're close (Ctrl + wheel still zooms the camera) |
 | Mouse | Look around |
 | Mouse wheel | Pick the next or previous hotbar slot |
 | Ctrl + wheel, or + / - | Zoom the camera in and out (all the way in is first person) |
 | O or F5 | Switch between first person and over the shoulder |
-| Left click | Swing, or use the selected item (eat or drink what's in your hand, cast and reel in with a fishing rod, fire a slingshot, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking); throw whoever you're carrying |
+| Left click | Swing, or use the selected item (eat or drink what's in your hand, cast and reel in with a fishing rod, fire a slingshot, throw a snowball, throw water over another player, stick someone with a needle, clip a leash on your dog, start busking); throw whoever you're carrying |
 | Shift + left click | With a water bottle in hand: pour it over your own head to cool down |
-| Right click or X | Pick up |
-| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal, scrape up roadkill, lift someone who's out cold over your shoulder (and put them down again) |
+| Right click or X | Pick up; in winter, on snowy grass, in a park or an alley, pack a snowball |
+| E | Search trash cans, look in a shopping cart or a dropped bag, ask people for change, talk to trading hobos, enter shops, board a subway train, feed an animal, scrape up roadkill, lift someone who's out cold over your shoulder (and put them down again, or lay them in an empty shopping cart) |
 | Q | Grab a shopping cart and push it, or let go of it |
 | H | Hitch your leashed dogs to the cart you're pushing, or unhitch them |
 | V (hold) | Orders for your animals: point at one and let go |
 | D F J K or arrow keys | Hit the notes while busking |
 | L | Light a trash can on fire (needs a lighter) |
-| C | Sit |
+| C | Sit; by an empty shopping cart, climb in (C or Space to climb out) |
 | F | Eat or drink: the first food on your hotbar, or any in your bag. You lift it to your mouth, even with a weapon in hand |
 | Tab or I | Bag, crafting and camp building |
 | Right click an item in your bag | Drop one (Shift: drop all of it) |
@@ -62,8 +62,8 @@ Xbox and PlayStation controllers both work; plug one in and pick it up. The game
 | --- | --- |
 | Left stick | Move (click it to run until you stop) |
 | Right stick | Look around |
-| A (Cross) | Jump |
-| B (Circle) | Pick up; back out of a menu |
+| A (Cross) | Jump; hop on the back of a rolling cart |
+| B (Circle) | Pick up, or pack a snowball on snowy ground; back out of a menu |
 | X (Square) | Search, talk, enter, look inside, feed |
 | Y (Triangle) | Eat |
 | RT (R2) | Swing, or use the selected item |
@@ -95,7 +95,7 @@ Every piece on the **Walls** page is yours to build from the start, no blueprint
 | Half wall, Metal half wall | 2 cardboard, or 2 scrap | Fences, balcony rails, low walls |
 | Window wall, Metal window wall | 2 cardboard or 3 scrap, and 1 wood | Walls with an opening you can see and shoot through |
 | Plywood door | 3 wood, 1 scrap | A door that only opens for you |
-| Plank floor | 3 wood | The ground, upstairs floors and balconies |
+| Plank floor | 3 wood | The ground, upstairs floors and balconies (with flattened cardboard boxes laid over the planks) |
 | Plank stairs | 4 wood, 1 scrap | Getting upstairs |
 | Scrap roof | 2 scrap, 2 wood | The top |
 
@@ -112,7 +112,9 @@ You can have up to 150 pieces in your camp.
 
 Every 30 in-game days the season turns: **winter**, **spring**, **summer**, **fall**, and round again. The snow melts, the trees blossom, then go green, then orange; spring and fall bring rain, and summer days are scorching. The calendar is saved with the world.
 
-The **Temp** gauge shows your body temperature. Blue on the left is freezing: you slow down more and more, then start taking damage. Red on the right is heatstroke: you take damage, and if it maxes out you pass out for about 15 seconds. Let it fall right to the bottom of the blue and the cold knocks you out instead. You lie there for up to 25 seconds, still freezing (though slower than if you were awake), and only warming up brings you round. Fires, your bed, your chair, a roof, the subway and the Mission all help in the cold. In the heat, find shade, drink water, take layers off, or pour a bottle of water over your head (Shift + click). Another player can throw water over you to cool you down, and it brings you round if you've passed out from the heat (not from the cold). A friend can also pick you up and carry you to a fire or into the shade: being carried keeps you warmer, and you take longer to come round.
+The **Temp** gauge shows your body temperature. Blue on the left is freezing: you slow down more and more, then start taking damage. Red on the right is heatstroke: you take damage, and if it maxes out you pass out for about 15 seconds. Let it fall right to the bottom of the blue and the cold knocks you out instead. You lie there for up to 25 seconds, still freezing (though slower than if you were awake), and only warming up brings you round. Fires, your bed, your chair, a roof, the subway and the Mission all help in the cold.
+
+**Snowball fights:** in winter, snow covers the grass, the parks and the alleys (the streets and sidewalks are plowed). Stand on snowy ground and press **right click** (or **X**) to pack a snowball; you can carry 12. Hold one and click to throw it where you're aiming. A player it hits falls over, takes no damage and gets straight back up, and nobody can be knocked down again in the next few seconds. Snowballs melt when winter ends. In the heat, find shade, drink water, take layers off, or pour a bottle of water over your head (Shift + click). Another player can throw water over you to cool you down, and it brings you round if you've passed out from the heat (not from the cold). A friend can also pick you up and carry you to a fire or into the shade: being carried keeps you warmer, and you take longer to come round.
 
 ## Clothes
 
@@ -120,7 +122,7 @@ You wear a **top**, **bottoms**, **shoes** and a **hat**, and you can change eac
 
 At Threads, pick anything and a big picture shows you wearing it over what you've got on. **Inspect** fills the screen with it: drag to turn it round, right-drag to move it, and use the mouse wheel to zoom in on the details. The Style tab has Inspect buttons too.
 
-Every piece is cut from its own cloth: wool, denim, knit, quilted nylon, flannel, canvas, leather and more, each with a weave you can see up close. They're tailored like real clothes, with seams, top-stitching, buttons, cuffs, belt loops, pockets, zips, and laces through eyelets. Long coats and the loose end of a scarf are **heavy cloth**: they swing as you walk and run, your knees push the coat out with each stride, and they settle within a swing or two when you stop.
+Every piece is cut from its own cloth: wool, denim, knit, quilted nylon, flannel, canvas, leather and more, each with a weave you can see up close. They're tailored like real clothes, with seams, top-stitching, buttons, cuffs, belt loops, pockets, zips, and laces through eyelets. Long coats and the loose end of a scarf are **heavy cloth**: they swing as you walk and run, your knees push the coat out with each stride, and they settle within a swing or two when you stop. When you crouch, sit or ride, the front of your coat rides up over your knees. The puffer jacket is shiny, smooth nylon.
 
 You can also take everything off and go **streaking** in your boxers. You'll freeze in winter, but it's the coolest way through a summer day. If a cop sees you, you're arrested and spend a day in a jail cell, unless you pay $50 bail at the cell door.
 
@@ -130,19 +132,23 @@ Your hobo has a real body now. Get hit by a car and you're thrown down the stree
 
 **Crouch** by holding **Ctrl** (on a controller, click the right stick; hold it to sit instead). You move slowly, you can't run or jump, and you fit under low things. Stray animals don't notice you until you're less than half the usual distance away, so you can sneak up on a cat or past a dog at night.
 
-When somebody is knocked out (from the heat, the cold or a needle), or lying dead before they respawn, walk up and press **E** to **sling them over your shoulder**. They hang there and swing as you walk. You can't run, jump, build or push a cart while you carry someone. Press **E** to lay them down, or **click to throw them** a few metres. If you get hit hard you drop them, and if they come round on your shoulder they wriggle off.
+When somebody is knocked out (from the heat, the cold or a needle), or lying dead before they respawn, walk up and press **E** to **sling them over your shoulder**. They hang there and swing as you walk. You can't run, jump, build or push a cart while you carry someone. Press **E** to lay them down (by an empty shopping cart, you lay them in it), or **click to throw them** a few metres. If you get hit hard you drop them, and if they come round on your shoulder they wriggle off.
 
 ## Dropping things
 
-In your bag, pick something and press **Drop 1**, **Drop half** or **Drop all**, or right-click it (Shift + right-click drops all of it). It goes into a bag on the ground that anyone can open with **E**. Everything you drop in the same spot goes into the same bag, and it lasts 15 minutes.
+In your bag, pick something and press **Drop 1**, **Drop half** or **Drop all**, or right-click it (Shift + right-click drops all of it). It goes into a bag that sits on the ground, which anyone can open with **E**. Everything you drop in the same spot goes into the same bag, and it lasts 15 minutes.
 
 ## Carrying and shopping carts
 
 Everything you carry has a weight, and you can carry 30 kg. Over that you slow right down, can't run, and past 125% you can't jump. Your bag (Tab) shows the total.
 
-Searching trash now opens a **loot window**: take what you want, one at a time or all at once (E), and whatever you leave goes back in for the next hobo.
+Searching trash opens a **loot window**: take what you want, one at a time or all at once (E), and whatever you leave goes back in for the next hobo.
 
 **Shopping carts** sit outside the bodegas and around the city. Press **E** to look inside and move things between the cart and your bag (it holds 90 kg), and **Q** to grab the handle and push it along. A cart belongs to whoever pushed it last, so other players can wheel yours away if you leave it lying around.
+
+- **Ride on the back:** get the cart rolling and press **Space** to hop onto the plank across its bottom rack and coast along. **A / D** steer, **S** brakes and **Space** hops off. You step off when it rolls to a stop, and hitting something at speed sends you flying. With a dog team hitched up, you always ride on the back.
+- **Sit inside:** by an empty cart, press **C** to climb into the basket, and anyone can push you around. Press **C** or **Space** to climb out.
+- **Wheel someone around:** carrying someone who's out cold? Press **E** by an empty cart to lay them in it instead. They ride along in the basket, and if they wake up they're sitting in the cart.
 
 ## Stray animals, needles and taming
 
