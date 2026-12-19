@@ -40,7 +40,7 @@ These are the default keys. Change any of them in **Controls**; the prompts on s
 | V (hold) | Orders for your animals: point at one and let go |
 | D F J K or arrow keys | Hit the notes while busking |
 | L | Light a trash can on fire (needs a lighter) |
-| C | Sit; by an empty shopping cart, climb in (C or Space to climb out) |
+| C | Sit (on a bench, crate or armchair if you're next to one, otherwise on the ground); by an empty shopping cart, climb in (C or Space to climb out) |
 | F | Eat or drink: the first food on your hotbar, or any in your bag. You lift it to your mouth, even with a weapon in hand |
 | Tab or I | Bag, crafting and camp building |
 | Right click an item in your bag | Drop one (Shift: drop all of it) |
@@ -131,6 +131,8 @@ You can also take everything off and go **streaking** in your boxers. You'll fre
 Your hobo has a real body now. Get hit by a car and you're thrown down the street, tumbling, and land wherever physics takes you. Then you pick yourself up, off your back or off your front depending on how you landed. A long drop (about 4 m or more) hurts and leaves you sprawled on the ground, and so does crashing a dog sled at speed. Anyone lying in the road gets shoved along by the next car.
 
 **Crouch** by holding **Ctrl** (on a controller, click the right stick; hold it to sit instead). You move slowly, you can't run or jump, and you fit under low things. Stray animals don't notice you until you're less than half the usual distance away, so you can sneak up on a cat or past a dog at night.
+
+**Sit** with **C**. Next to a park bench, a milk crate or an armchair, you sit down on it; anywhere else you sit on the ground with your knees up. Walk off, or press **C** again, to get up. Emotes you do sitting down (or riding in a cart) use just your arms and top half, so you stay in your seat.
 
 When somebody is knocked out (from the heat, the cold or a needle), or lying dead before they respawn, walk up and press **E** to **sling them over your shoulder**. They hang there and swing as you walk. You can't run, jump, build or push a cart while you carry someone. Press **E** to lay them down (by an empty shopping cart, you lay them in it), or **click to throw them** a few metres. If you get hit hard you drop them, and if they come round on your shoulder they wriggle off.
 
